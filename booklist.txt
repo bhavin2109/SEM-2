@@ -1,0 +1,5 @@
+1|Naruto|Kishimoto|1000|200
+2|AOT|Unknown|500|200
+3|Demon Slayer|Giyu Tomioka|1200|130
+4|Tomodachi|Unknown|1200|270
+5|Sword Art Online|Unknown|1000|200
